@@ -8,7 +8,7 @@ tags:
 
 ## Introduction
 
-[HAProxy](https://www.haproxy.org/) is a high-performance TCP and HTTP reverse proxy load balancer used by major websites including GitHub, Stack Overslow, Reddit, Slack and Tumblr. It is considered the *de-facto* open source load balancer.
+[HAProxy](https://www.haproxy.org/) is a high-performance TCP and HTTP reverse proxy load balancer used by major websites including GitHub, Stack Overflow, Reddit, Slack and Tumblr. It is considered the *de-facto* open source load balancer.
 
 ## Prerequisites and assumptions
 
